@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panduan umrah mandiri</title>
+<meta name="description" content="Panduan umrah mandiri gratis dalam bahasa Indonesia: urutan ibadah, jadwal persiapan, gambaran biaya, dan template Excel yang bisa diunduh.">
+<meta property="og:title" content="Panduan umrah mandiri, gratis">
+<meta property="og:description" content="Urutan ibadah, jadwal persiapan, gambaran biaya, dan template Excel.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23eef3f1'/%3E%3Cpath d='M6 8h20v19H6z' fill='%2315171a'/%3E%3Cpath d='M6 12h20v3H6z' fill='%23d8a93a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Figtree:wght@400;500;600;700&family=Reem+Kufi:wght@500;600&display=swap">
+<style>
+:root{--ink:#15171a;--soft:#4b5557;--marble:#fff;--stone:#e6eeec;--line:#c6d3d0;--green:#1f5c4d;--deep:#10362e;--gold:#d8a93a;--sky:#12505f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--marble);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi",Figtree,sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px)}
+h2{font-size:clamp(29px,3.6vw,42px)}
+h3{font-size:23px}
+p{margin:0;max-width:66ch}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.in{max-width:1200px;margin:auto}
+section,footer{padding:clamp(48px,7vw,92px) max(5vw,18px)}
+.head{display:grid;gap:12px;margin-bottom:clamp(26px,4vw,44px)}
+.head p{color:var(--soft);font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:10px;background:var(--gold);color:#1d1503;font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:#e7bd55}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.btn.line:hover{background:#ffffff22}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px}
+
+header{position:sticky;top:0;z-index:5;background:var(--sky);color:#fff;padding:0 max(5vw,18px)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:60px}
+header a{color:#fff;text-decoration:none}
+.brand{font:600 20px "Reem Kufi",Figtree,sans-serif;white-space:nowrap}
+nav{display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:12px 11px;min-height:44px;font-weight:500;font-size:15.5px}
+nav a:hover{text-decoration:underline}
+
+.hero{position:relative;padding-block:0;background:linear-gradient(#12505f,#3f8a92 42%,#f0c9a0 82%);color:#fff;overflow:hidden}
+.hero .in{position:relative;z-index:1;min-height:min(680px,calc(100vh - 60px));padding-top:clamp(38px,8vh,92px)}
+.hero .txt{max-width:530px;display:grid;gap:20px}
+.hero p{font-size:19px;max-width:44ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+h1,h2,h3{word-spacing:.12em}
+
+.step{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px clamp(24px,4vw,56px);padding-block:34px;border-top:1px solid var(--line);align-items:start}
+.pic{background:var(--stone);border-radius:14px;display:block;width:100%;height:auto}
+.step ul{margin:12px 0 0;padding-left:19px;display:grid;gap:7px}
+.step li::marker{color:var(--green)}
+.note{margin-top:14px;font-size:15.5px;color:var(--soft)}
+.doa{background:var(--stone);border-radius:14px;padding:18px 20px}
+.step>:first-child{grid-row:span 2}.step>:last-child{grid-column:2}
+.step>:last-child:not(.doa){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.doa b{font-weight:600;color:var(--green);font-size:15px}
+.ar{font:27px/2 Amiri,"Noto Naskh Arabic",serif;direction:rtl;text-align:right;margin:4px 0 6px}
+.doa i{display:block;margin-bottom:6px}
+.doa small{color:var(--soft);font-size:14px}
+.pick{display:flex;gap:4px;padding:4px;background:var(--stone);border-radius:12px;margin:14px 0 4px;border:0}
+.pick label{flex:1;position:relative}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:grid;place-items:center;min-height:44px;border-radius:9px;font-weight:600;font-size:15px;text-align:center;padding:4px 8px}
+.pick input:checked+span{background:var(--green);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--gold)}
+[hidden]{display:none!important}
+.ban{background:var(--ink);color:#fff;border-radius:16px;padding:clamp(22px,3.4vw,38px);margin-top:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px}
+.ban ul{margin:0;padding-left:18px;columns:2;column-gap:36px}
+.ban li{break-inside:avoid;margin-bottom:8px}
+.ban li::marker{color:var(--gold)}
+.ban p{color:#cfd6d6;margin-top:10px;font-size:15.5px}
+
+.prep{background:var(--green);color:#fff}
+.prep .head p{color:#d5e6e0}
+.date{display:flex;flex-wrap:wrap;align-items:end;gap:14px 20px;margin-bottom:30px}
+.date label{font-weight:600;display:grid;gap:7px}
+.date input{font:500 17px Figtree,sans-serif;min-height:50px;padding:8px 14px;border:0;border-radius:10px;background:#fff;color:var(--ink);width:230px;max-width:100%}
+#warn{flex:1 1 320px;background:#fff;color:var(--ink);border-radius:10px;padding:12px 16px;font-size:15.5px}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(20px,3vw,40px);list-style:none;margin:0;padding:0}
+.time>li{border-top:3px solid var(--gold);padding-top:14px}
+.time time,.time .when{font-weight:600;color:#f3d48b;display:block;margin:2px 0 10px}
+.time ul{margin:0;padding-left:18px;display:grid;gap:7px}
+
+.cost{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(26px,5vw,72px);align-items:center}
+.big{font:600 clamp(44px,6.4vw,76px)/1 "Reem Kufi",Figtree,sans-serif;color:var(--green);margin:18px 0 10px}
+.bars{display:grid;gap:17px}
+.bars div{display:grid;grid-template-columns:1fr auto;gap:5px 12px;font-weight:500}
+.bars u{grid-column:1/-1;height:20px;border-radius:5px;background:var(--green)}
+.bars div:first-child u{background:var(--gold)}
+.src{font-size:14.5px;color:var(--soft);margin-top:16px}
+
+.off{background:var(--stone)}
+.pdfs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px)}
+.pdfs article{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:center}
+.pdfs img{width:100%;height:auto;border-radius:14px;box-shadow:0 16px 34px -12px #10362e88}
+.pdfs h3{margin-bottom:10px}.pdfs .src{margin:10px 0 18px}.saved:not(:empty){margin-top:18px;font-weight:600}
+.get{background:var(--marble)}
+.getg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(26px,5vw,72px);align-items:center}
+.get .acts{margin-top:24px}
+.get .acts .btn.line{color:var(--green)}
+.get .acts .btn.line:hover{background:#1f5c4d18}
+.sheet{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px -18px #10362e66}
+.sheet .bar{background:var(--green);color:#fff;padding:13px 18px;font-weight:700}
+.sheet dl{margin:0;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr)}
+.sheet dt,.sheet dd{margin:0;padding:8px 18px;border-bottom:1px solid #dfe8e5;font-size:15px}
+.sheet dt{font-weight:600;background:#f4f8f7}
+#saved{margin-top:12px;font-weight:600}
+
+.game{background:var(--deep);color:#fff;padding-bottom:0;overflow:hidden}
+.game .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,70px);align-items:end}
+.game .txt{padding-bottom:clamp(48px,7vw,92px);display:grid;gap:18px;justify-items:start}
+.game p{color:#d5e6e0}
+.game svg{display:block;width:100%;height:auto}
+.soon{font-weight:600;color:#f3d48b!important}
+
+.vid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:28px}
+.vid a{color:inherit;text-decoration:none;display:grid;grid-template-rows:auto 1fr;gap:12px}
+.vid svg{width:100%;display:block;border-radius:12px}
+.vid a:hover b{text-decoration:underline}
+.vid span{display:block;color:var(--soft);font-size:15px;margin-top:4px}
+
+.rule{background:var(--stone)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px clamp(24px,5vw,64px)}
+.rules h3{font-size:20px;margin-bottom:6px}
+.rules p{font-size:16px}
+.rules a{font-size:15px}
+.tel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;padding-top:28px;border-top:1px solid #b5c6c2}
+.tel a{font:600 27px "Reem Kufi",Figtree,sans-serif;text-decoration:none;white-space:nowrap}
+.tel span{display:block;font-size:15px}
+.tel a.s{font-size:20px;line-height:40px}
+footer{background:var(--ink);color:#c9d0d0;padding-block:40px}
+footer .in{display:grid;gap:12px}footer a{color:#fff}
+
+@media(max-width:1000px){
+.pdfs{grid-template-columns:minmax(0,1fr)}
+.step{grid-template-columns:minmax(0,220px) minmax(0,1fr)}
+.hero svg{inset:auto auto 0 50%;width:auto;height:67vw;aspect-ratio:16/9;transform:translateX(-57%)}
+.hero .in{min-height:calc(67vw + 270px)}
+.time,.vid,.tel{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+header .in{display:block;padding-top:10px}nav{margin-inline:-11px}
+html{scroll-padding-top:100px}
+.hero .in{padding-top:34px}
+.step,.ban,.cost,.getg,.game .g,.rules,.time{grid-template-columns:minmax(0,1fr)}
+.pic{max-width:300px}.step>:first-child{grid-row:auto}.step>:last-child{grid-column:1}
+.ban ul{columns:1}
+.pdfs article{grid-template-columns:minmax(0,116px) minmax(0,1fr);gap:18px;align-items:start}
+.game .txt{padding-bottom:0}
+.vid{gap:22px 14px}
+.sheet dl{grid-template-columns:minmax(0,8.4em) minmax(0,1fr)}.sheet dt,.sheet dd{padding:8px 12px}
+.acts .btn{flex:1 1 200px}
+}
+@media(max-width:470px){.hero .in{min-height:800px}.hero svg{height:400px;transform:translateX(-67%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#urutan">Langsung ke isi</a>
+<header><div class="in">
+<a class="brand" href="#atas">Umrah Mandiri</a>
+<nav aria-label="Menu utama"><a href="#urutan">Urutan umrah</a><a href="#persiapan">Persiapan</a><a href="#biaya">Biaya</a><a href="#pdf">Unduhan</a><a href="#game">Game</a><a href="#video">Video</a><a href="#aturan">Aturan</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="atas">
+<svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6e6d3"/><stop offset="1" stop-color="#fffdf9"/></linearGradient>
+<linearGradient id="k1" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#26292d"/><stop offset="1" stop-color="#15171a"/></linearGradient>
+<linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f0cc71"/><stop offset="1" stop-color="#b98620"/></linearGradient>
+</defs>
+<path d="M0 560C180 470 300 520 450 470S760 400 900 455s300-60 450-10 180 50 250 30v300H0Z" fill="#a9b9ad" opacity=".55"/>
+<path d="M0 610C200 540 380 590 560 545s420 30 620-10 300 0 420-15v250H0Z" fill="#8d9f97" opacity=".6"/>
+<g id="mosque"></g>
+<path d="M0 716H1600V900H0Z" fill="url(#fl)"/>
+<g fill="none" stroke="#d9bf9f" stroke-width="2.5"><ellipse cx="1070" cy="800" rx="400" ry="66"/><ellipse cx="1070" cy="808" rx="540" ry="94"/><ellipse cx="1070" cy="816" rx="700" ry="126"/></g>
+<path d="M860 800 1130 836 1330 794 1560 834 1130 880Z" fill="#c99d78" opacity=".42"/>
+<path d="M1330 768c96-8 150 14 148 36s-96 38-190 30l-90-8" fill="none" stroke="#b7a894" stroke-width="30"/>
+<path d="M1330 754c96-8 150 14 148 36s-96 38-190 30l-90-8" fill="none" stroke="#fffaf2" stroke-width="22"/>
+<path d="M850 440 1130 420V836L850 800Z" fill="url(#k1)"/>
+<path d="M1130 420 1330 442V794L1130 836Z" fill="#0b0c0e"/>
+<path d="M850 440 1130 420 1330 442 1060 456Z" fill="#33373b"/>
+<path d="M850 522 1130 512V566L850 570Z" fill="url(#au)"/><path d="M1130 512 1330 524V570L1130 566Z" fill="#a87a1f"/>
+<g id="calli" fill="none" stroke="#5d430c" stroke-width="3.4" stroke-linecap="round"></g>
+<path d="M902 640 966 639V777L902 770Z" fill="url(#au)"/><path d="M910 650 958 649V768L910 762Z" fill="none" stroke="#7a5814" stroke-width="3"/><path d="M934 650V765" stroke="#7a5814" stroke-width="3"/>
+<path d="M845 794 1130 830 1335 788V802L1130 848 845 808Z" fill="#e9dccb"/>
+<ellipse cx="859" cy="757" rx="8" ry="12" fill="#c3cacc"/><ellipse cx="859" cy="757" rx="4" ry="7" fill="#1a1a1a"/>
+</svg>
+<div class="in"><div class="txt">
+<h1>Panduan umrah mandiri, gratis</h1>
+<p>Urutan ibadah, jadwal persiapan, dan gambaran biaya untuk Anda yang berangkat dari Indonesia tanpa rombongan travel.</p>
+<div class="acts"><a class="btn" href="#pdf">Unduh PDF dan template</a><a class="btn line" href="#urutan">Lihat urutan umrah</a></div>
+</div></div>
+</section>
+
+<section id="urutan"><div class="in">
+<div class="head"><h2>Lima tahap umrah, dari miqat sampai tahallul</h2>
+<p>Rukunnya adalah niat ihram, tawaf, sai, dan tahallul, dikerjakan berurutan.</p></div>
+
+<article class="step">
+<div><svg class="pic" id="pJ" viewBox="0 0 300 230" role="img" aria-label="Jendela pesawat menghadap langit saat melewati miqat"></svg><svg class="pic" id="pM" viewBox="0 0 300 230" role="img" aria-label="Masjid Bir Ali dengan menara dan pohon kurma" hidden></svg></div>
+<div><h3>Ihram di miqat</h3>
+<div class="pick" role="radiogroup" aria-label="Kota pendaratan"><label><input type="radio" name="miqat" id="mJ" value="J" checked><span>Mendarat di Jeddah</span></label><label><input type="radio" name="miqat" id="mM" value="M"><span>Mendarat di Madinah</span></label></div>
+<ul id="tJ"><li>Mandi, potong kuku, dan pakai pakaian ihram sebelum naik pesawat atau saat transit.</li><li>Niat di pesawat, sebelum melewati miqat. Dengarkan pengumuman awak kabin.</li><li>Simpan kain ihram di tas kabin, bukan di bagasi.</li></ul>
+<ul id="tM" hidden><li>Anda bisa ke Masjid Nabawi lebih dulu, belum perlu berihram.</li><li>Mandi dan pakai pakaian ihram di hotel.</li><li>Berhenti di Masjid Bir Ali (Dzulhulaifah) dalam perjalanan ke Makkah, shalat sunnah, lalu niat di sana.</li></ul>
+<p class="note" id="nJ">Ulama berbeda pendapat tentang mengambil miqat setelah mendarat di Jeddah. Tanyakan kepada pembimbing Anda.</p>
+<p class="note">Pria memakai dua lembar kain tanpa jahitan. Wanita menutup aurat, dengan wajah dan telapak tangan terbuka.</p></div>
+<div><div class="doa"><b>Niat umrah di miqat</b><p class="ar" lang="ar">لَبَّيْكَ اللَّهُمَّ عُمْرَةً</p><i>Labbaikallahumma 'umratan</i><span>Aku penuhi panggilan-Mu ya Allah untuk berumrah.</span> <small>(HR. Muslim)</small></div><div class="doa"><b>Talbiyah</b><p class="ar" lang="ar">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ</p><i>Labbaikallahumma labbaik, labbaika laa syariika laka labbaik, innal hamda wan ni'mata laka wal mulk, laa syariika lak</i><span>Aku penuhi panggilan-Mu ya Allah, tiada sekutu bagi-Mu. Segala puji, nikmat, dan kekuasaan adalah milik-Mu, tiada sekutu bagi-Mu.</span> <small>(HR. Bukhari dan Muslim)</small></div></div>
+</article>
+
+<article class="step">
+<svg class="pic" id="pG" viewBox="0 0 300 230" role="img" aria-label="Gerbang Masjidil Haram dengan dua menara"></svg>
+<div><h3>Masuk Masjidil Haram</h3><ul><li>Taruh koper di hotel dan istirahat secukupnya. Larangan ihram tetap berlaku.</li><li>Berwudhu, lalu masuk dengan kaki kanan sambil membaca doa.</li><li>Baca talbiyah sampai mulai tawaf.</li><li>Sepakati titik kumpul bersama rombongan.</li></ul></div>
+<div><div class="doa"><b>Masuk masjid</b><p class="ar" lang="ar">اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ</p><i>Allahummaftah lii abwaaba rahmatik</i><span>Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.</span> <small>(HR. Muslim)</small></div></div>
+</article>
+
+<article class="step">
+<svg class="pic" id="pT" viewBox="0 0 300 300" role="img" aria-label="Denah tawaf dari atas: tujuh putaran berlawanan arah jarum jam, mulai dari Hajar Aswad"></svg>
+<div><h3>Tawaf tujuh putaran</h3><ul><li>Mulai dan akhiri sejajar Hajar Aswad, dengan Ka'bah selalu di sisi kiri.</li><li>Setiap sejajar Hajar Aswad, beri isyarat dan bertakbir. Tidak perlu berdesakan untuk menciumnya.</li><li>Pria membuka bahu kanan, dan berjalan cepat pada tiga putaran pertama bila memungkinkan.</li><li>Berjalan di luar dinding Hijr Ismail.</li><li>Setelah selesai, tutup bahu, shalat dua rakaat di belakang Maqam Ibrahim, lalu minum zamzam.</li></ul><p class="note">Jaga wudhu selama tawaf. Wanita yang haid menunda tawaf sampai suci.</p></div>
+<div><div class="doa"><b>Memulai tiap putaran tawaf</b><p class="ar" lang="ar">بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ</p><i>Bismillahi wallahu akbar</i><span>Dengan nama Allah, Allah Mahabesar.</span> <small>(Riwayat Ibnu Umar)</small></div><div class="doa"><b>Antara Rukun Yamani dan Hajar Aswad</b><p class="ar" lang="ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p><i>Rabbanaa aatinaa fid dunyaa hasanah, wa fil aakhirati hasanah, wa qinaa 'adzaaban naar</i><span>Ya Tuhan kami, berilah kami kebaikan di dunia dan di akhirat, dan lindungilah kami dari azab neraka.</span> <small>(QS. Al-Baqarah: 201)</small></div><div class="doa"><b>Minum air zamzam</b><p class="ar" lang="ar">اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا وَاسِعًا، وَشِفَاءً مِنْ كُلِّ دَاءٍ</p><i>Allahumma innii as-aluka 'ilman naafi'aa, wa rizqan waasi'aa, wa syifaa-an min kulli daa'</i><span>Ya Allah, aku memohon ilmu yang bermanfaat, rezeki yang luas, dan kesembuhan dari segala penyakit.</span> <small>(Riwayat Ibnu Abbas)</small></div></div>
+</article>
+
+<article class="step">
+<svg class="pic" id="pS" viewBox="0 0 300 300" role="img" aria-label="Tujuh perjalanan sai: mulai di Shafa dan berakhir di Marwah"></svg>
+<div><h3>Sai antara Shafa dan Marwah</h3><ul><li>Mulai dari Shafa. Shafa ke Marwah dihitung satu perjalanan, Marwah ke Shafa dihitung dua.</li><li>Perjalanan ketujuh berakhir di Marwah. Jarak totalnya sekitar 3,15 km.</li><li>Di atas Shafa dan Marwah, menghadap Ka'bah dan berdoa.</li><li>Pria berlari kecil di antara dua tanda hijau.</li></ul></div>
+<div><div class="doa"><b>Mendekati Shafa, hanya di awal sai</b><p class="ar" lang="ar">إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ، أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ</p><i>Innash shafaa wal marwata min sya'aa-irillah. Abda-u bimaa bada-allaahu bih</i><span>Sesungguhnya Shafa dan Marwah termasuk syiar Allah. Aku memulai dengan apa yang Allah mulai.</span> <small>(QS. Al-Baqarah: 158, HR. Muslim)</small></div><div class="doa"><b>Di atas Shafa dan Marwah, tiga kali</b><p class="ar" lang="ar">لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ</p><i>Laa ilaaha illallahu wahdahu laa syariika lah, lahul mulku wa lahul hamdu wa huwa 'alaa kulli syai-in qadiir. Laa ilaaha illallahu wahdah, anjaza wa'dah, wa nashara 'abdah, wa hazamal ahzaaba wahdah</i><span>Tiada Tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan pujian, dan Dia Mahakuasa atas segala sesuatu. Dia menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan musuh sendirian.</span> <small>(HR. Muslim)</small></div></div>
+</article>
+
+<article class="step">
+<svg class="pic" id="pC" viewBox="0 0 300 230" role="img" aria-label="Gunting dan potongan rambut"></svg>
+<div><h3>Tahallul</h3><ul><li>Pria mencukur atau memotong rambut, dan gundul lebih utama.</li><li>Wanita memotong ujung rambut kira-kira seujung jari.</li><li>Umrah selesai, dan semua larangan ihram berakhir.</li></ul></div>
+<div class="doa"><b>Sebelum meninggalkan Makkah</b><p>Kerjakan tawaf wada' sebagai amalan terakhir. Untuk umrah, ulama berbeda pendapat tentang hukumnya, jadi ikuti pembimbing Anda.</p></div>
+</article>
+
+<div class="ban"><div><h3>Larangan selama ihram</h3><p>Berlaku sejak niat sampai tahallul. Bila telanjur melanggar, tanyakan dam atau fidyah kepada pembimbing.</p></div>
+<ul><li>Pria: pakaian berjahit yang membentuk badan dan penutup kepala</li><li>Wanita: cadar dan sarung tangan</li><li>Wewangian, termasuk sabun beraroma</li><li>Memotong rambut, bulu badan, dan kuku</li><li>Berburu hewan darat</li><li>Menikah dan hubungan suami istri</li></ul></div>
+</div></section>
+
+<section class="prep" id="persiapan"><div class="in">
+<div class="head"><h2>Mulai bersiap sekitar delapan bulan sebelumnya</h2><p>Isi tanggal berangkat, lalu lihat kapan setiap tahap perlu selesai.</p></div>
+<div class="date"><label for="tgl">Tanggal berangkat<input type="date" id="tgl"></label><p id="warn" role="status" hidden></p></div>
+<ol class="time" id="time">
+<li><h3>Rencana dan paspor</h3><span class="when" data-a="240" data-b="200">8 sampai 6,5 bulan sebelum berangkat</span><ul><li>Tentukan tanggal, durasi, dan anggota rombongan</li><li>Cek kalender musim umrah dan imbauan perjalanan</li><li>Susun anggaran bersama</li><li>Pastikan paspor berlaku minimal 6 bulan sejak berangkat</li></ul></li>
+<li><h3>Tiket dan hotel</h3><span class="when" data-a="180" data-b="90">6 sampai 3 bulan sebelum berangkat</span><ul><li>Beli tiket pulang-pergi, perhatikan lama transit dan bagasi</li><li>Bandingkan hotel dari jarak jalan kaki dan aturan batal</li><li>Tanyakan apakah hotel bisa dipakai untuk visa</li><li>Mulai belajar manasik</li></ul></li>
+<li><h3>Kesehatan dan transportasi</h3><span class="when" data-a="60" data-b="25">2 bulan sampai 25 hari sebelum berangkat</span><ul><li>Latihan jalan kaki 30 sampai 60 menit</li><li>Vaksin meningitis dan polio, simpan sertifikatnya</li><li>Surat sehat, JKN aktif, dan asuransi perjalanan</li><li>Pesan kereta cepat Haramain dan mobil bandara</li></ul></li>
+<li><h3>Visa dan pendaftaran</h3><span class="when" data-a="24" data-b="13">24 sampai 13 hari sebelum berangkat</span><ul><li>Ajukan visa umrah dan paket layanan</li><li>Cocokkan nama dan nomor paspor di visa</li><li>Daftar di sistem Kementerian Haji dan Umrah</li><li>Ambil izin umrah dan Raudhah di Nusuk</li></ul></li>
+<li><h3>Berkemas</h3><span class="when" data-a="14" data-b="1">2 minggu sampai 1 hari sebelum berangkat</span><ul><li>Siapkan riyal, kartu, dan eSIM</li><li>Unduh peta offline dan tandai hotel</li><li>Cetak salinan dokumen dua rangkap</li><li>Pisahkan perlengkapan ihram ke tas kabin</li></ul></li>
+<li><h3>Pulang</h3><span class="when" data-t="Mulai 3 hari sebelum tiba di Indonesia">Mulai 3 hari sebelum tiba di Indonesia</span><ul><li>Isi deklarasi All Indonesia sebelum mendarat</li><li>Laporkan realisasi layanan ke sistem Kementerian</li><li>Tutup catatan keuangan dan bagi sisa dana</li></ul></li>
+</ol>
+</div></section>
+
+<section id="biaya"><div class="in cost">
+<div><h2>Tiket pesawat adalah biaya terbesar</h2><p class="big">Rp27,1 juta</p><p>Gambaran per orang untuk 4 jamaah dalam satu kamar, 12 hari: 6 malam di Makkah dan 3 malam di Madinah.</p>
+<p class="src">Dihitung dari contoh terisi di template. Sebagian harga dari pengalaman umrah 2025/2026, sebagian perkiraan, dengan kurs Rp4.936 per riyal (BI, 22 Desember 2026). Belum termasuk dana darurat. Ganti dengan penawaran yang Anda dapat.</p></div>
+<div class="bars"><div><span>Tiket pesawat</span><b>Rp12,0 juta</b><u style="width:100%"></u></div><div><span>Penginapan</span><b>Rp4,8 juta</b><u style="width:40%"></u></div><div><span>Dokumen dan kesehatan</span><b>Rp4,4 juta</b><u style="width:36%"></u></div><div><span>Transportasi</span><b>Rp3,0 juta</b><u style="width:25%"></u></div><div><span>Konsumsi</span><b>Rp1,8 juta</b><u style="width:15%"></u></div><div><span>Perlengkapan dan lain-lain</span><b>Rp1,1 juta</b><u style="width:9%"></u></div></div>
+</div></section>
+
+<section class="off" id="pdf"><div class="in">
+<div class="head"><h2>Simpan panduan di HP sebelum berangkat</h2><p>Dua PDF ini berukuran layar HP dan bisa dibaca tanpa internet. Unduh selagi masih ada sinyal, lalu bagikan ke semua anggota rombongan.</p></div>
+<div class="pdfs">
+<article><img src="gambar/sampul-panduan.jpg" width="420" height="747" alt="Sampul PDF panduan umrah mandiri" loading="lazy"><div><h3>Panduan lengkap umrah</h3><p>Persiapan, tata cara, doa, masalah saat ibadah, keadaan darurat, dan kalimat Arab praktis. Ada juga kartu darurat untuk dicetak.</p><p class="src">PDF, 51 halaman, sekitar 210 KB</p><a class="btn" id="d3" href="unduhan/panduan-umrah-mandiri-offline.pdf" download>Unduh panduan</a></div></article>
+<article><img src="gambar/sampul-tempat.jpg" width="420" height="747" alt="Sampul PDF tempat dan biaya umrah mandiri" loading="lazy"><div><h3>Tempat dan perkiraan biaya</h3><p>Pilihan tempat di Makkah, Madinah, dan sekitarnya untuk menyusun itinerary, dengan tiket masuk, jam buka, transportasi, dan kisaran hotel.</p><p class="src">PDF, 31 halaman, sekitar 110 KB</p><a class="btn" id="d4" href="unduhan/tempat-dan-biaya-umrah-mandiri.pdf" download>Unduh daftar tempat</a></div></article>
+</div><p class="saved" id="saved2" role="status"></p></div></section>
+
+<section class="get" id="template"><div class="in getg">
+<div><h2>Template Excel untuk merencanakan dan memantau</h2><p style="margin-top:14px">Isi kolom krem saja. Tenggat, anggaran, dan sisa dana dihitung otomatis. Rumusnya sederhana, jadi mudah Anda ubah sendiri.</p>
+<div class="acts"><a class="btn" id="d1" href="unduhan/template-panduan-umrah-mandiri.xlsx" download>Unduh template kosong</a><a class="btn line" id="d2" href="unduhan/contoh-terisi-panduan-umrah-mandiri.xlsx" download>Unduh contoh terisi</a></div>
+<p id="saved" role="status"></p>
+<p class="src">Format .xlsx, sekitar 63 KB, gratis tanpa mendaftar. Nama di contoh terisi adalah nama rekaan. Hindari menulis nomor paspor bila file akan Anda bagikan.</p></div>
+<div class="sheet"><div class="bar">Isi template: 12 sheet</div><dl>
+<dt>Beranda</dt><dd>Hitung mundur, progres, dan saldo</dd>
+<dt>Data Perjalanan</dt><dd>Tanggal, kurs, dan daftar jamaah</dd>
+<dt>Persiapan</dt><dd>33 tugas dengan tenggat otomatis</dd>
+<dt>Dokumen, Booking</dt><dd>Status dokumen per orang dan pesanan</dd>
+<dt>Anggaran, Transaksi</dt><dd>Rencana biaya, uang masuk, dan uang keluar</dd>
+<dt>Itinerary</dt><dd>Contoh jadwal harian 12 hari</dd>
+<dt>Perlengkapan</dt><dd>55 barang, lengkap dengan prioritasnya</dd>
+<dt>Panduan Ibadah, Doa</dt><dd>29 langkah dan 11 bacaan pokok</dd>
+<dt>Info Penting</dt><dd>Aturan, aplikasi, dan kontak darurat</dd></dl></div>
+</div></section>
+
+<section class="game" id="game"><div class="in g">
+<div class="txt"><h2>Game manasik: belajar urutan sambil bermain</h2><p>Jalani umrah sebagai jamaah dalam game RPG singkat. Pilih mendarat di Jeddah atau Madinah, berihram di miqat, lalu selesaikan tawaf, sai, dan tahallul.</p>
+<p class="soon">Sekitar 15 menit, di HP atau laptop. Ukurannya ringan, sekitar 0,3 MB</p><a class="btn" href="game/index.html">Main game manasik</a></div>
+<svg id="pP" viewBox="0 0 640 340" role="img" aria-label="Peta perjalanan game: pesawat atau Bir Ali, Masjidil Haram, tawaf, sai, lalu tahallul"></svg>
+</div></section>
+
+<section id="video"><div class="in">
+<div class="head"><h2>Lihat perjalanan umrah mandiri Aina</h2><p>Empat video dari pengalaman nyata, mulai dari memesan tiket sampai di Madinah.</p></div>
+<div class="vid" id="vid"></div>
+<a class="btn" href="https://www.youtube.com/@its.aination?sub_confirmation=1">Subscribe channel itsaination</a>
+</div></section>
+
+<section class="rule" id="aturan"><div class="in">
+<div class="head"><h2>Cek ulang aturan ini sebelum memesan</h2><p>Diperiksa pada 31 Desember 2026. Aturan bisa berubah sewaktu-waktu.</p></div>
+<div class="rules">
+<div><h3>Musim umrah 1448 H berakhir April 2027</h3><p>Visa terakhir terbit 9 Maret, masuk terakhir 23 Maret, dan keluar terakhir 7 April 2027.</p><a href="https://thehajj.guide/news/umrah-1448-season-sets-visa-entry-and-departure-deadlines-04d9e2">Ringkasan kalender Kementerian Haji Saudi</a></div>
+<div><h3>Visa dipakai masuk dalam 30 hari</h3><p>Hitungannya sejak visa terbit, jadi jangan mengajukan terlalu dini. Lama tinggal sampai 90 hari, dibatasi akhir musim.</p><a href="https://umrah.to/guides/umrah-visa-rules-2027">Aturan visa umrah 2027</a></div>
+<div><h3>Umrah mandiri diakui undang-undang</h3><p>Dasarnya UU 14/2025. Uji materi perkara 239/PUU-XXIV/2026 di Mahkamah Konstitusi belum ditemukan putusannya per 6 Desember 2026.</p><a href="https://mediaasphirasi.org/insight/umrah-mandiri-ketentuan-dan-risikonya">Ketentuan dan risikonya</a></div>
+<div><h3>Daftar paling lambat 7 hari kerja sebelumnya</h3><p>Pendaftaran lewat sistem Kementerian Haji dan Umrah. Siapkan paspor, tiket pulang-pergi, surat sehat, JKN aktif, visa, dan bukti paket layanan. Asuransi juga wajib.</p><a href="https://haji.go.id/regulasi">Permen Haji dan Umrah 4/2025</a></div>
+<div><h3>Vaksin meningitis minimal 10 hari sebelum tiba</h3><p>Jamaah dari Indonesia juga perlu minimal satu dosis polio IPV, dianjurkan 4 minggu sebelumnya.</p><a href="https://mediaasphirasi.org/insight/syarat-kesehatan-dan-vaksin-umrah-haji">Syarat kesehatan dan vaksin</a></div>
+<div><h3>Raudhah memakai izin gratis dari Nusuk</h3><p>Jadwal pria dan wanita berbeda, dan slot cepat habis. Batas satu kunjungan per 365 hari dilaporkan berlaku.</p><a href="https://umrah.nusuk.sa">Situs Nusuk Umrah</a></div>
+</div>
+<div class="tel"><div><a href="tel:911">911</a><span>Keadaan darurat di Arab Saudi</span></div><div><a href="tel:937">937</a><span>Layanan kesehatan Arab Saudi</span></div><div><a href="tel:1966">1966</a><span>Pusat layanan jamaah</span></div><div><a class="s" href="tel:+966503609667">+966 503609667</a><span>Hotline KJRI Jeddah</span></div></div>
+</div></section>
+</main>
+
+<footer><div class="in"><p>Panduan pribadi yang dibagikan gratis dan tidak menjual apa pun. Situs ini bukan situs resmi pemerintah Indonesia atau Arab Saudi.</p><p>Isi ibadah adalah ringkasan. Untuk perbedaan pendapat, ikuti ustaz atau pembimbing Anda.</p><p><a href="#atas">Kembali ke atas</a></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),put=(i,h)=>{$(i).innerHTML=h},rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const arch=(x,y,w,h,c)=>`<path d="M${x} ${y+h}V${y+w*.6}Q${x} ${y+w*.2} ${x+w/2} ${y}Q${x+w} ${y+w*.2} ${x+w} ${y+w*.6}V${y+h}Z" fill="${c}"/>`;
+const minaret=(x,b,h,w)=>`<g><path d="M${x-w/2} ${b}V${b-h*.62}h${w}V${b}Z" fill="#fbf0e2"/><path d="M${x+w*.12} ${b}V${b-h*.62}h${w*.38}V${b}Z" fill="#dcc3a8"/><path d="M${x-w*.36} ${b-h*.62}v${-h*.22}h${w*.72}v${h*.22}Z" fill="#fbf0e2"/><path d="M${x+w*.1} ${b-h*.62}v${-h*.22}h${w*.26}v${h*.22}Z" fill="#dcc3a8"/><path d="M${x-w*.75} ${b-h*.6}h${w*1.5}l${-w*.2} ${h*.03}h${-w*1.1}ZM${x-w*.6} ${b-h*.83}h${w*1.2}l${-w*.2} ${h*.025}h${-w*.8}Z" fill="#cfae8a"/><path d="M${x-w*.3} ${b-h*.84}Q${x-w*.34} ${b-h*.9} ${x} ${b-h*.95}Q${x+w*.34} ${b-h*.9} ${x+w*.3} ${b-h*.84}Z" fill="#f4e2cc"/><path d="M${x} ${b-h*.94}V${b-h}" stroke="#c8952b" stroke-width="${w*.1}"/></g>`;
+const palm=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-3 0Q-1-40 2-70h5Q4-40 5 0Z" fill="#7d6248"/><path d="M4-70Q-20-92-38-62-18-78 4-70-10-104-30-98-8-94 4-70 8-104 30-100 12-92 4-70 28-90 44-60 24-76 4-70Z" fill="#2c6b55"/></g>`;
+const kaaba=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0-96 56-100V8L0 0Z" fill="#1d2023"/><path d="M56-100 98-95V-2L56 8Z" fill="#0a0b0d"/><path d="M0-76 56-78V-64L0-63Z" fill="#d8a93a"/><path d="M56-78 98-75V-63L56-64Z" fill="#a87a1f"/><path d="M12-42 26-42V-8L12-10Z" fill="#d8a93a"/></g>`;
+
+put('mosque',minaret(810,716,500,42)+minaret(1480,716,500,42)
++`<path d="M0 560H1600V716H0Z" fill="#f7e8d6"/><path d="M0 552H1600v12H0Z" fill="#d9bc9b"/><path d="M0 634H1600v8H0Z" fill="#dcc3a8"/>`
++rep(40,i=>arch(6+i*40,574,28,60,'#c49f7d'))+rep(27,i=>arch(8+i*60,650,44,66,'#b48c69')));
+put('calli',rep(9,i=>`<path d="M${868+i*29} ${552-i*.6}q6-20 10-4t10-4M${874+i*29} ${535-i*.6}h9"/>`)+rep(6,i=>`<path d="M${1146+i*30} ${548+i*.4}q6-18 10-3t9-3"/>`));
+
+put('pJ',`<defs><linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#12505f"/><stop offset="1" stop-color="#f0c9a0"/></linearGradient><clipPath id="wn"><rect x="92" y="28" width="116" height="172" rx="54"/></clipPath></defs><path d="M0 0H300V230H0Z" fill="#d5dfdd"/><rect x="76" y="12" width="148" height="204" rx="70" fill="#f5f8f7"/><rect x="86" y="22" width="128" height="184" rx="60" fill="#b9c7c4"/><g clip-path="url(#wn)"><path d="M80 20H220V210H80Z" fill="url(#s1)"/><path d="M80 176q34-26 70-8t70-14v60H80Z" fill="#c78f68"/><path d="M80 190q40-14 80 0t60-6v30H80Z" fill="#a8714f"/><path d="M92 150 214 118l6 10-90 42Z" fill="#fff"/><path d="M130 170 220 128v10l-70 38Z" fill="#aebcbc"/><path d="M92 28H208V54H92Z" fill="#eef3f2"/></g>`);
+put('pM',`<path d="M0 0H300V230H0Z" fill="#9cc7c6"/><path d="M0 128q80-40 160-14t140-18v134H0Z" fill="#c9b594"/>${minaret(212,190,168,17)}<path d="M50 122H250V192H50Z" fill="#fbf0e2"/><path d="M50 118H250v7H50Z" fill="#cfae8a"/>${rep(6,i=>arch(60+i*31,136,23,56,'#b48c69'))}<path d="M112 118q0-34 34-38 34 4 34 38Z" fill="#fffaf2"/><path d="M146 80q34 4 34 38h-20q0-28-14-38Z" fill="#dcc3a8"/><path d="M0 190H300V230H0Z" fill="#e3d2b4"/>${palm(30,208,.95)}${palm(270,212,1.05)}`);
+put('pG',`<path d="M0 0H300V230H0Z" fill="#9cc7c6"/>${minaret(74,200,186,22)}${minaret(226,200,186,22)}<path d="M20 116H280V202H20Z" fill="#f7e8d6"/><path d="M94 84H206V202H94Z" fill="#fffaf2"/><path d="M94 78H206v8H94ZM20 110H94v8H20ZM206 110H280v8H206Z" fill="#cfae8a"/>${arch(116,96,68,106,'#d8a93a')}${arch(124,106,52,96,'#1f5c4d')}${rep(2,i=>arch(28+i*32,134,24,68,'#b48c69')+arch(214+i*32,134,24,68,'#b48c69'))}<path d="M0 200H300V230H0Z" fill="#fff"/><path d="M124 202 90 230H210L176 202Z" fill="#d6e2df"/>`);
+put('pT',`<path d="M0 0H300V300H0Z" fill="#e6eeec"/>${rep(7,i=>`<circle cx="150" cy="150" r="${74+i*9}" fill="none" stroke="${i<3?'#1f5c4d':'#7fa79b'}" stroke-width="3"/>`)}<path d="M112 108Q112 82 150 82T188 108" fill="none" stroke="#fff" stroke-width="8"/><path d="M118 118H182V184H118Z" fill="#15171a"/><path d="M124 124H176V178H124Z" fill="none" stroke="#d8a93a" stroke-width="2"/><path d="M182 160v14" stroke="#d8a93a" stroke-width="5"/><circle cx="182" cy="184" r="6" fill="#d8a93a"/><path d="M186 188 246 246" stroke="#b98620" stroke-width="3" stroke-dasharray="5 5"/><g fill="#1f5c4d"><path d="M270 150l12 0-6-15ZM30 150l12 0-6 15ZM150 18v12l-15-6ZM150 270v12l15-6Z"/></g><g font-family="Figtree,sans-serif" font-size="13" font-weight="600" fill="#15171a"><text x="298" y="264" text-anchor="end">Hajar Aswad</text><text x="4" y="266">Rukun</text><text x="4" y="281">Yamani</text><text x="4" y="18">Hijr Ismail</text></g><path d="M40 250 112 190M62 22 122 88" stroke="#4b5557" stroke-width="1.5"/>`);
+put('pS',`<path d="M0 0H300V300H0Z" fill="#e6eeec"/><path d="M112 56H138V262H112ZM162 56H188V262H162Z" fill="#b9dccd" opacity="0"/><path d="M104 60H128V262H104Z" fill="#b8dccc"/><path d="M168 60H192V262H168Z" fill="#b8dccc" opacity="0"/><path d="M0 40Q28 30 40 60V262H0ZM300 40Q272 30 260 60V262H300Z" fill="#b59a7d"/>${rep(7,i=>{const y=72+i*29,o=i%2===0,a=o?46:254,b=o?250:50,h=o?-10:10;return`<path d="M${a} ${y}H${b}" stroke="${o?'#1f5c4d':'#5f8f82'}" stroke-width="4"/><path d="M${b} ${y}l${h} -7v14Z" fill="${o?'#1f5c4d':'#5f8f82'}"/><circle cx="150" cy="${y}" r="11" fill="#fff"/><text x="150" y="${y+5}" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="14" fill="#15171a">${i+1}</text>`})}<g font-family="Figtree,sans-serif" font-size="15" font-weight="700" fill="#15171a"><text x="8" y="26">Shafa</text><text x="292" y="26" text-anchor="end">Marwah</text></g><text x="116" y="284" text-anchor="middle" font-family="Figtree,sans-serif" font-size="13" fill="#1f5c4d" font-weight="600">Tanda hijau</text>`);
+put('pC',`<path d="M0 0H300V230H0Z" fill="#e6eeec"/><ellipse cx="156" cy="198" rx="98" ry="9" fill="#c6d3d0"/><g transform="rotate(-24 150 115)"><path d="M146 122 236 60q12-6 10 4L160 134Z" fill="#8c9a9c"/><path d="M146 108 240 158q8 8-4 8L138 122Z" fill="#c9d3d4"/><path d="M146 108 240 158 142 114Z" fill="#fff"/><circle cx="96" cy="86" r="25" fill="none" stroke="#1f5c4d" stroke-width="13"/><circle cx="92" cy="148" r="25" fill="none" stroke="#10362e" stroke-width="13"/><path d="M116 100 156 126M112 134 156 108" stroke="#173f36" stroke-width="13"/><circle cx="150" cy="117" r="5" fill="#d8a93a"/></g><g fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round"><path d="M206 186q12-10 26-3M196 194q16-7 30-1M222 176q8-7 20-3M120 194q10-8 22-3"/></g>`);
+put('pP',`<path d="M0 340V230Q120 190 250 224T640 180V340Z" fill="#1f5c4d"/><path d="M0 340V280Q160 240 330 270T640 240V340Z" fill="#2f7d69"/><path d="M60 250Q150 300 236 262T400 268 500 250 590 226" fill="none" stroke="#d8a93a" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/><g transform="translate(24 96) rotate(-12)"><path d="M0 26Q10 12 40 12H118Q140 16 146 26 138 36 118 36H22Q4 36 0 26Z" fill="#fff"/><path d="M58 30H92L62 66H48Z" fill="#b9c7c4"/><path d="M4 22-8-8H10L30 14Z" fill="#d8a93a"/></g>${palm(52,250,.8)}<g transform="translate(196 124) scale(.78)">${minaret(20,180,170,18)}${minaret(136,180,170,18)}<path d="M0 116H156V180H0Z" fill="#f7e8d6"/>${rep(5,i=>arch(9+i*29,130,21,50,'#b48c69'))}</g>${kaaba(350,262,1.05)}<path d="M480 250q14-36 34-32 22 6 26 28Z" fill="#c9a988"/><path d="M566 236q12-46 34-42 26 6 34 38Z" fill="#a8876a"/><g font-family="Figtree,sans-serif" font-size="24" font-weight="600" fill="#fff" text-anchor="middle"><text x="50" y="318">Miqat</text><text x="220" y="318">Masjidil Haram</text><text x="384" y="318">Tawaf</text><text x="478" y="318">Sai</text><text x="582" y="318">Tahallul</text></g>`);
+
+const play='<circle cx="160" cy="90" r="25" fill="#fff"/><path d="M152 76 176 90 152 104Z" fill="#12505f"/>';
+put('vid',[
+['FE8Yrh80Xcc','Persiapan','Booking pesawat dan hotel, akomodasi di Saudi, visa, dan vaksin',`<path d="M0 0H320V180H0Z" fill="#1f5c4d"/><g transform="rotate(-9 160 90)"><path d="M46 34H150V166H46Z" fill="#10362e"/><circle cx="98" cy="84" r="22" fill="none" stroke="#d8a93a" stroke-width="4"/><path d="M76 124H120M82 136H114" stroke="#d8a93a" stroke-width="4"/><path d="M176 50H284V126H176Z" fill="#fff"/><path d="M176 50H284V72H176Z" fill="#d8a93a"/><path d="M254 72V126" stroke="#9db5ae" stroke-width="2" stroke-dasharray="4 4"/></g>`],
+['liqBnOI8HRc','Keberangkatan','Ulasan Oman Air, drama imigrasi, dan bagasi hilang',`<path d="M0 0H320V180H0Z" fill="#3f8a92"/><path d="M0 150q60-30 130-10t190-16v56H0Z" fill="#f0c9a0"/><g transform="translate(52 50) rotate(-10) scale(1.5)"><path d="M0 26Q10 12 40 12H118Q140 16 146 26 138 36 118 36H22Q4 36 0 26Z" fill="#fff"/><path d="M58 30H92L62 66H48Z" fill="#b9c7c4"/><path d="M4 22-8-8H10L30 14Z" fill="#d8a93a"/></g>`],
+['Jx_zKi6TjDA','Selama di Makkah',"Hotel, bus Makkah, dan Masjid Aisyah di Tan'im",`<path d="M0 0H320V180H0Z" fill="#e4b98f"/><path d="M0 140H320V180H0Z" fill="#fffaf2"/>${minaret(48,142,130,14)}${minaret(280,142,130,14)}<path d="M0 100H320V142H0Z" fill="#f7e8d6"/>${rep(11,i=>arch(6+i*29,108,20,34,'#b48c69'))}${kaaba(108,162,1.12)}`],
+['BzYa4AsG1SE','Selama di Madinah','Kereta cepat, hotel, Masjid Quba, Raudhah, dan kafe',`<path d="M0 0H320V180H0Z" fill="#9cc7c6"/>${minaret(50,160,146,15)}${minaret(274,160,146,15)}<path d="M20 112H300V180H20Z" fill="#fbf0e2"/>${rep(8,i=>arch(28+i*34,124,25,56,'#b48c69'))}<path d="M108 112Q104 50 160 36 216 50 212 112Z" fill="#1f7a55"/><path d="M160 36Q216 50 212 112H184Q190 60 160 36Z" fill="#155a3f"/><path d="M160 36V18" stroke="#d8a93a" stroke-width="4"/>`]
+].map(([id,t,d,s])=>`<a href="https://www.youtube.com/watch?v=${id}"><svg viewBox="0 0 320 180" aria-hidden="true">${s}${play}</svg><div><b>${t}</b><span>${d}</span></div></a>`).join(''));
+
+const miqat=()=>{const j=$('mJ').checked;['pJ','tJ','nJ'].forEach(i=>$(i).toggleAttribute('hidden',!j));['pM','tM'].forEach(i=>$(i).toggleAttribute('hidden',j))};
+$('mJ').onchange=$('mM').onchange=miqat;miqat();
+
+const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const fmt=(d,y)=>d.toLocaleDateString('id-ID',{day:'numeric',month:'short',...(y?{year:'numeric'}:{})});
+const now=add(new Date(),0);
+const dates=()=>{
+  const v=$('tgl').value,w=$('warn'),d=v?new Date(+v.slice(0,4),+v.slice(5,7)-1,+v.slice(8,10)):null,ok=d&&d.getFullYear()>2000;
+  document.querySelectorAll('.when[data-a]').forEach(e=>{e.dataset.t??=e.textContent;
+    if(!ok){e.textContent=e.dataset.t;return}
+    const a=add(d,-e.dataset.a),b=add(d,-e.dataset.b);e.textContent=fmt(a,a.getFullYear()!==b.getFullYear())+' sampai '+fmt(b,1)});
+  let m='';
+  if(ok){const n=Math.round((d-now)/864e5);
+    if(n<0)m='Tanggal ini sudah lewat. Pilih tanggal berikutnya.';
+    else if(d>new Date(2027,2,22)&&d<new Date(2027,5,30))m='Musim 1448 H menerima kedatangan terakhir pada 23 Maret 2027. Tunggu kalender musim 1449 H sebelum membeli tiket.';
+    else if(n<240)m='Tinggal '+n+' hari. Beberapa tahap awal sudah lewat, jadi dahulukan paspor, tiket, dan visa.';
+    else m=n+' hari lagi. Semua tahap masih bisa diikuti.';}
+  w.textContent=m;w.hidden=!m};
+let old='';try{old=localStorage.getItem('tgl-berangkat')||''}catch{}
+$('tgl').value=old||iso(add(now,250));
+$('tgl').oninput=()=>{dates();try{localStorage.setItem('tgl-berangkat',$('tgl').value)}catch{}};
+dates();
+}
+</script>
+</body>
+</html>
