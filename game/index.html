@@ -330,7 +330,7 @@ function person({sex='pria',tint=0x5b7f95,skin=0xa9744f,outfit='biasa',hair=0x1a
  const w=sex==='wanita',sets={biasa:[],ihram:[],idhtiba:[]},tag=(m,...n)=>{n.forEach(k=>sets[k].push(m));return m};
  const kg=T('kaki',LV);kg.translate(0,-.95,0);
  const legs=[-1,1].map(s=>{const l=new THREE.Group();l.position.set(s*.095,.95,0);low.add(l);M(kg,sk,l);if(!w)tag(M(cap(.085,.76),tr,l),'biasa');M(soft(.1,.07,.27,.03),shoe,l,0,-.9,.05);return l});
- M(T('torso',LV),sk,up);
+ const bd=M(T('torso',LV),sk,up);
  const arms=[-1,1].map(s=>{const a=new THREE.Group();a.position.set(s*.2,.45,0);a.rotation.z=s*.09;up.add(a);M(T('lengan',LV,1,true,true),sk,a);return a});
  const head=new THREE.Group();head.position.y=.76;up.add(head);M(kepala(LV),sk,head,0,0,w?.028:0);
  let hairM=null;
@@ -346,10 +346,14 @@ function person({sex='pria',tint=0x5b7f95,skin=0xa9744f,outfit='biasa',hair=0x1a
   for(let i=0;i<p.count;i++){let x=p.getX(i);if(x<0)p.setX(i,x*=lerp(1,.66,sstep(0,-.1,x)));const lim=lerp(.17,.63,sstep(-.17,.1,x));if(p.getY(i)>lim)p.setY(i,lim)}dg.computeVertexNormals();
   tag(M(dg,MAT.ihram,up),'idhtiba')}
 const o={g,low,up,arms,legs,head,hairM,t:rnd()*9,pose:{hip:0,sit:0,arm:0,right:0},cur:{hip:0,sit:0,arm:0,right:0},
-  dress(k){for(const n in sets)sets[n].forEach(m=>m.visible=false);sets[k].forEach(m=>m.visible=true);o.outfit=k},
+  dress(k){for(const n in sets)sets[n].forEach(m=>m.visible=false);sets[k].forEach(m=>m.visible=true);bd.visible=!w&&k!=='ihram';o.outfit=k},
   tick(dt,sp){const c=o.cur,q=o.pose;for(const k in c)c[k]+=(q[k]-c[k])*Math.min(1,dt*7);o.t+=dt*(1.2+sp*1.75);const a=clamp(sp/4,0,1)*(w||o.outfit!=='biasa'?.125:.6),s=Math.sin(o.t*2.1);
    legs[0].rotation.x=s*a;legs[1].rotation.x=-s*a;arms[0].rotation.x=-s*a*.9-c.arm*1.25-c.right*2.5;arms[1].rotation.x=s*a*.9-c.arm*1.25;arms[0].rotation.y=c.arm*.45;arms[1].rotation.y=-c.arm*.45;
    const k=1-c.sit*.62;low.scale.y=k;up.position.y=.95*k+Math.abs(Math.cos(o.t*2.1))*.03*clamp(sp/3,0,1)+Math.sin(o.t*.9)*.003;up.rotation.x=c.hip+clamp(sp/9,0,.12);head.rotation.x=-c.hip*.15+c.arm*-.15}};
+ /* aurat: saat membungkuk, lapisan dalam dan sambungan pinggang memakai kain, bukan kulit */
+ const neck=M(sub(tabung(K.torso.slice(-3).map(q=>[...q]),8),LV),sk,up),hips=[];
+ const lapis=(mt,...k)=>{tag(M(T('torso',LV,1.02),mt,up),...k).position.y=-.035;const b=M(new THREE.SphereGeometry(1,20,14),mt,up);b.scale.set(w?.28:.225,.19,.19);tag(b,...k);hips.push(b)};
+ if(w){lapis(cl,'biasa');lapis(MAT.ihram,'ihram','idhtiba')}else lapis(MAT.ihram,'ihram');
  o.dress(outfit);return o}
 
 function crowdGeo(w){const lv=MOBILE?0:1,cl=[],sk=[],P=(g,x,y,z)=>{g=g.toNonIndexed();g.translate(x,y,z);return g};
@@ -556,7 +560,7 @@ const put=(x,z,tx,tz)=>{G.pos.set(x,G.L.h(x,z),z);if(tx!==undefined)lookAt(tx,tz
 const npc=(p,x,z,tx,tz)=>{p.g.position.set(x,G.L.h(x,z),z);p.g.rotation.y=Math.atan2((tx??G.pos.x)-x,(tz??G.pos.z)-z);p.g.visible=true};
 function load(name){const mk={haram,birali,plane};if(!G.levels[name])G.levels[name]=mk[name]();G.L=G.levels[name];G.L.name=name;G.L.scene.add(me.g,guide.g,friend.g,beam);guide.g.visible=friend.g.visible=false;R.shadowMap.needsUpdate=true;G.snap=true}
 const wear=k=>{me.dress(k);G.ihram=k!=='biasa'};
-async function shalat(){G.lock=true;me.pose.arm=.9;await sleep(1000);me.pose.arm=.3;me.pose.hip=1.35;await sleep(1000);me.pose.hip=0;await sleep(600);me.pose.sit=.95;me.pose.hip=1.55;await sleep(1300);me.pose.hip=.05;await sleep(800);me.pose.hip=1.55;await sleep(1000);me.pose.sit=me.pose.hip=me.pose.arm=0;await sleep(500);G.lock=false}
+async function shalat(){G.lock=true;me.pose.arm=.9;await sleep(1000);me.pose.arm=.3;await sleep(500);me.pose.arm=1;me.pose.hip=1.35;await sleep(1000);me.pose.arm=0;me.pose.hip=0;await sleep(600);me.pose.sit=.95;me.pose.hip=1.95;me.pose.arm=1.85;await sleep(1300);me.pose.hip=.05;me.pose.arm=.45;await sleep(800);me.pose.hip=1.95;me.pose.arm=1.85;await sleep(1000);me.pose.sit=me.pose.hip=me.pose.arm=0;await sleep(500);G.lock=false}
 async function pray(ms=1500){G.lock=true;me.pose.arm=1;await sleep(ms);me.pose.arm=0;G.lock=false}
 const pria=()=>G.sex==='pria', P0='Ustaz Hamid', T0=()=>pria()?'Farid, teman serombongan':'Salma, teman serombongan';
 
