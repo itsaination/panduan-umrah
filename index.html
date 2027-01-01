@@ -32,13 +32,16 @@ section,footer{padding:clamp(48px,7vw,92px) max(5vw,18px)}
 .btn:hover{background:#e7bd55}
 .btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
 .btn.line:hover{background:#ffffff22}
+.yt{background:#c9202b;color:#fff;gap:9px}.yt:hover{background:#dc3540}.yt svg{width:17px;height:17px;flex:none}
+header .brand{margin-right:4px}header .yt{flex:none;min-height:44px;padding:6px 15px;font-size:15px}
+.cta{background:var(--sky);color:#fff;padding-block:clamp(38px,5vw,60px)}.cta .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px}.cta h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}.cta p{color:#d3e6e8;font-size:18px}.cta .in>div{flex:1 1 420px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px}
 
 header{position:sticky;top:0;z-index:5;background:var(--sky);color:#fff;padding:0 max(5vw,18px)}
-header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:60px}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:60px}.brand{flex:none}
 header a{color:#fff;text-decoration:none}
 .brand{font:600 20px "Reem Kufi",Figtree,sans-serif;white-space:nowrap}
-nav{display:flex;overflow-x:auto;scrollbar-width:none}
+nav{display:flex;min-width:0;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;padding:12px 11px;min-height:44px;font-weight:500;font-size:15.5px}
 nav a:hover{text-decoration:underline}
 
@@ -144,7 +147,7 @@ footer .in{display:grid;gap:12px}footer a{color:#fff}
 .time,.vid,.tel{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:700px){
-header .in{display:block;padding-top:10px}nav{margin-inline:-11px}
+header .in{display:block;padding-top:14px;position:relative}nav{margin:6px -11px 0}header .yt{position:absolute;top:8px;right:0}
 html{scroll-padding-top:100px}
 .hero .in{padding-top:34px}
 .step,.ban,.cost,.getg,.game .g,.rules,.time{grid-template-columns:minmax(0,1fr)}
@@ -165,6 +168,7 @@ html{scroll-padding-top:100px}
 <header><div class="in">
 <a class="brand" href="#atas">Umrah Mandiri</a>
 <nav aria-label="Menu utama"><a href="#urutan">Urutan umrah</a><a href="#persiapan">Persiapan</a><a href="#biaya">Biaya</a><a href="#pdf">Unduhan</a><a href="#game">Game</a><a href="#video">Video</a><a href="#aturan">Aturan</a></nav>
+<a class="btn yt" href="https://www.youtube.com/@its.aination?sub_confirmation=1" aria-label="Subscribe channel YouTube Aina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Subscribe</a>
 </div></header>
 
 <main>
@@ -257,15 +261,15 @@ html{scroll-padding-top:100px}
 
 <section id="biaya"><div class="in cost">
 <div><h2>Tiket pesawat adalah biaya terbesar</h2><p class="big">Rp27,1 juta</p><p>Gambaran per orang untuk 4 jamaah dalam satu kamar, 12 hari: 6 malam di Makkah dan 3 malam di Madinah.</p>
-<p class="src">Dihitung dari contoh terisi di template. Sebagian harga dari pengalaman umrah 2025/2026, sebagian perkiraan, dengan kurs Rp4.936 per riyal (BI, 22 Desember 2026). Belum termasuk dana darurat. Ganti dengan penawaran yang Anda dapat.</p></div>
+<p class="src">Dihitung dari contoh terisi di template. Semua angka adalah perkiraan, dengan kurs Rp4.936 per riyal (BI, 22 Desember 2026). Belum termasuk dana darurat. Ganti dengan penawaran yang Anda dapat.</p></div>
 <div class="bars"><div><span>Tiket pesawat</span><b>Rp12,0 juta</b><u style="width:100%"></u></div><div><span>Penginapan</span><b>Rp4,8 juta</b><u style="width:40%"></u></div><div><span>Dokumen dan kesehatan</span><b>Rp4,4 juta</b><u style="width:36%"></u></div><div><span>Transportasi</span><b>Rp3,0 juta</b><u style="width:25%"></u></div><div><span>Konsumsi</span><b>Rp1,8 juta</b><u style="width:15%"></u></div><div><span>Perlengkapan dan lain-lain</span><b>Rp1,1 juta</b><u style="width:9%"></u></div></div>
 </div></section>
 
 <section class="off" id="pdf"><div class="in">
 <div class="head"><h2>Simpan panduan di HP sebelum berangkat</h2><p>Dua PDF ini berukuran layar HP dan bisa dibaca tanpa internet. Unduh selagi masih ada sinyal, lalu bagikan ke semua anggota rombongan.</p></div>
 <div class="pdfs">
-<article><img src="gambar/sampul-panduan.jpg" width="420" height="747" alt="Sampul PDF panduan umrah mandiri" loading="lazy"><div><h3>Panduan lengkap umrah</h3><p>Persiapan, tata cara, doa, masalah saat ibadah, keadaan darurat, dan kalimat Arab praktis. Ada juga kartu darurat untuk dicetak.</p><p class="src">PDF, 51 halaman, sekitar 210 KB</p><a class="btn" id="d3" href="unduhan/panduan-umrah-mandiri-offline.pdf" download>Unduh panduan</a></div></article>
-<article><img src="gambar/sampul-tempat.jpg" width="420" height="747" alt="Sampul PDF tempat dan biaya umrah mandiri" loading="lazy"><div><h3>Tempat dan perkiraan biaya</h3><p>Pilihan tempat di Makkah, Madinah, dan sekitarnya untuk menyusun itinerary, dengan tiket masuk, jam buka, transportasi, dan kisaran hotel.</p><p class="src">PDF, 31 halaman, sekitar 110 KB</p><a class="btn" id="d4" href="unduhan/tempat-dan-biaya-umrah-mandiri.pdf" download>Unduh daftar tempat</a></div></article>
+<article><img src="gambar/sampul-panduan.jpg" width="420" height="747" alt="Sampul PDF panduan umrah mandiri" loading="lazy"><div><h3>Panduan lengkap umrah</h3><p>Persiapan, tata cara, doa, masalah saat ibadah, keadaan darurat, dan kalimat Arab praktis. Ada juga kartu darurat untuk dicetak.</p><p class="src">PDF, 52 halaman, sekitar 220 KB</p><a class="btn" id="d3" href="unduhan/panduan-umrah-mandiri-offline.pdf" download>Unduh panduan</a></div></article>
+<article><img src="gambar/sampul-tempat.jpg" width="420" height="747" alt="Sampul PDF tempat dan biaya umrah mandiri" loading="lazy"><div><h3>Tempat dan perkiraan biaya</h3><p>Pilihan tempat di Makkah, Madinah, dan sekitarnya untuk menyusun itinerary, dengan tiket masuk, jam buka, transportasi, dan kisaran hotel.</p><p class="src">PDF, 40 halaman, sekitar 3 MB</p><a class="btn" id="d4" href="unduhan/tempat-dan-biaya-umrah-mandiri.pdf" download>Unduh daftar tempat</a></div></article>
 </div><p class="saved" id="saved2" role="status"></p></div></section>
 
 <section class="get" id="template"><div class="in getg">
@@ -285,6 +289,9 @@ html{scroll-padding-top:100px}
 <dt>Info Penting</dt><dd>Aturan, aplikasi, dan kontak darurat</dd></dl></div>
 </div></section>
 
+<section class="cta" id="subscribe"><div class="in"><div><h2>Panduannya membantu? Subscribe channel Aina</h2><p>Semua panduan di sini gratis. Dengan subscribe di YouTube, Anda mendukung Aina dan tidak ketinggalan video perjalanan berikutnya.</p></div>
+<a class="btn yt" href="https://www.youtube.com/@its.aination?sub_confirmation=1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Subscribe di YouTube</a></div></section>
+
 <section class="game" id="game"><div class="in g">
 <div class="txt"><h2>Game manasik: belajar urutan sambil bermain</h2><p>Jalani umrah sebagai jamaah dalam game RPG singkat. Pilih mendarat di Jeddah atau Madinah, berihram di miqat, lalu selesaikan tawaf, sai, dan tahallul.</p>
 <p class="soon">Sekitar 15 menit, di HP atau laptop. Ukurannya ringan, sekitar 0,3 MB</p><a class="btn" href="game/index.html">Main game manasik</a></div>
@@ -294,7 +301,7 @@ html{scroll-padding-top:100px}
 <section id="video"><div class="in">
 <div class="head"><h2>Lihat perjalanan umrah mandiri Aina</h2><p>Empat video dari pengalaman nyata, mulai dari memesan tiket sampai di Madinah.</p></div>
 <div class="vid" id="vid"></div>
-<a class="btn" href="https://www.youtube.com/@its.aination?sub_confirmation=1">Subscribe channel itsaination</a>
+<p style="margin-bottom:16px">Subscribe supaya video perjalanan Aina berikutnya muncul di beranda YouTube Anda.</p><a class="btn yt" href="https://www.youtube.com/@its.aination?sub_confirmation=1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg>Subscribe channel itsaination</a>
 </div></section>
 
 <section class="rule" id="aturan"><div class="in">
